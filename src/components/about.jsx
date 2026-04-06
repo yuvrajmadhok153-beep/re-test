@@ -1,7 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import Pics from '../assets/profile.jpg'
-import Cards from './about.cards.jsx'
+// import Cards from './about.cards.jsx'
 
 const about = () => {
     return (

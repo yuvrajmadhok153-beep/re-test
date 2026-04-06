@@ -5,10 +5,7 @@ import 'aos/dist/aos.css'
 
 import Hero from '../components/hero.jsx'
 import About from '../components/about.jsx'
-import Skills from '../components/skills.jsx'
-import Projects from '../components/projects.jsx'
-import Certificates from '../components/certificates.jsx'
-import Gettouch from '../components/getintouch.jsx'
+import Footer from '../components/footer.jsx'
 
 const home = () => {
 
@@ -30,20 +27,8 @@ const home = () => {
         <About />
       </section>
 
-      <section  data-aos="zoom-in-up">
-        <Skills />
-      </section>
-
-      <section  data-aos="fade-up">
-        <Projects />
-      </section>
-
-      <section  data-aos="fade-up">
-        <Certificates />
-      </section>
-
       <section data-aos="fade-up">
-        <Gettouch />
+        <Footer />
       </section>
     </div>
   )
